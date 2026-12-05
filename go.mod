@@ -3,8 +3,8 @@ module github.com/USA-RedDragon/ipsc2mmdvm
 go 1.27.4
 
 require (
-	github.com/USA-RedDragon/configulator/v2 v2.6.0
-	github.com/USA-RedDragon/dmrgo/v2 v2.0.8
+	github.com/USA-RedDragon/configulator/v2 v2.6.5
+	github.com/USA-RedDragon/dmrgo/v2 v2.1.0
 	github.com/goccy/go-yaml v1.19.2
 	github.com/klauspost/compress v1.20.5
 	github.com/lmittmann/tint v1.2.1
@@ -25,10 +25,10 @@ require (
 	github.com/prometheus/common v0.73.1 // indirect
 	github.com/prometheus/procfs v0.23.0 // indirect
 	github.com/vishvananda/netns v0.0.5 // indirect
-	golang.org/x/mod v0.42.0 // indirect
-	golang.org/x/sync v0.24.0 // indirect
-	golang.org/x/sys v0.49.0 // indirect
-	golang.org/x/tools v0.52.0 // indirect
+	golang.org/x/mod v0.43.0 // indirect
+	golang.org/x/sync v0.25.0 // indirect
+	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/tools v0.53.0 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 )
 
