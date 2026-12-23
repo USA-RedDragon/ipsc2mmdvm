@@ -231,6 +231,7 @@ func (s *IPSCServer) burstWorker(quit <-chan struct{}) {
 			}
 			op, data, ok := s.splits.Repair(b.packetType, b.data)
 			if !ok {
+				slog.Debug("dropped IPSC packet", "peer", b.addr, "opcode", ipscpkt.Opcode(b.packetType), "reason", "xpr_split")
 				s.countDropped("xpr_split")
 				continue
 			}

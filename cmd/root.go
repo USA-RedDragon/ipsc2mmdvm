@@ -13,6 +13,7 @@ import (
 	"time"
 
 	"github.com/USA-RedDragon/configulator/v2"
+	ipscpkt "github.com/USA-RedDragon/dmrgo/v2/transport/ipsc"
 	"github.com/USA-RedDragon/ipsc2mmdvm/internal/config"
 	"github.com/USA-RedDragon/ipsc2mmdvm/internal/ipsc"
 	"github.com/USA-RedDragon/ipsc2mmdvm/internal/logging"
@@ -143,6 +144,12 @@ func runRoot(cmd *cobra.Command, _ []string) error {
 				return
 			}
 		}
+		u, err := ipscpkt.DecodeUser(data)
+		if err != nil {
+			slog.Debug("IPSC burst matched no network", "peer", addr, "opcode", ipscpkt.Opcode(packetType), "error", err)
+			return
+		}
+		slog.Debug("IPSC burst matched no network", "peer", addr, "opcode", u.Opcode, "src", u.Source, "dst", u.Destination, "slot", u.Info.Slot())
 	})
 
 	err = ipscServer.Start()
