@@ -16,6 +16,6 @@ jobs:
       contents: write
       issues: write
       packages: write
-    uses: USA-RedDragon/reusable-actions/.github/workflows/goreleaser.yaml@ff5d8c9d1d9fda2d1ca4cb4325987a429db9a85a # v2.0.39
+    uses: USA-RedDragon/reusable-actions/.github/workflows/goreleaser.yaml@194fb4a7e0de774f70035934b3bd1a9c222df4ad # v2.0.44
     secrets:
       token: ${{ secrets.GITHUB_TOKEN }}
